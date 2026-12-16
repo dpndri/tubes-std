@@ -1,0 +1,11 @@
+bin/
+obj/
+*.exe
+*.o
+*.depend
+*.layout
+Screenshot*.png
+~$*
+*.tmp
+Modul*.pdf
+dokumen/
