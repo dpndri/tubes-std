@@ -39,3 +39,9 @@ cd tubes-std/SiCepatREG
 g++ -std=c++11 *.cpp -o sicepat
 ./sicepat
 ```
+
+## Tim
+
+- Muhammad Irgie Dapiandri ([@dpndri](https://github.com/dpndri))
+- Adrian Hermawan
+- Fikri Ahmad Fadilah
